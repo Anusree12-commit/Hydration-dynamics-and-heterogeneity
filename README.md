@@ -6,7 +6,9 @@
 2. `python hbond_lifetime_pH3.py`
 3. `python dipole_rotation_pH3.py`
 4. `python gaussian_linear_fit_pH3.py`
-5. `python plot_non_gaussian_parameter_pH3.py`
+5. `python non_gaussian_parameter_pH3.py`
+6. `python plot_non_gaussian_parameter_pH3.py`
+
 
 Keep `common.py` in the same folder. File names, `DT_PS`, the protein selection and
 the 5 A shell are set there once. For another pH, change the file names in
@@ -14,3 +16,5 @@ the 5 A shell are set there once. For another pH, change the file names in
 
 Needs: MDAnalysis, NumPy, SciPy, Matplotlib, tqdm. `check_protonation.py` needs
 ParmEd (included with AmberTools). `tleap_pH3.in` needs AMBER or AmberTools.
+
+
